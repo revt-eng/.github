@@ -1,6 +1,6 @@
 # RevTurbine
 
-Monetization for product-led and agent-led growth. RevTurbine runs your plans, entitlements, trials, usage limits and in-app upgrade prompts from one Playbook, for human and agent users, so you can change pricing and packaging without changing code.
+Monetization for product-led and agent-led software. RevTurbine runs your plans, entitlements, trials, usage limits and in-app upgrade prompts from one Playbook, decides the right nudge or offer for each user in real time, and recommends changes that lift conversion, expansion and retention.
 
 ## Get started
 
