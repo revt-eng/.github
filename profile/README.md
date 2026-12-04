@@ -1,13 +1,13 @@
 # RevTurbine
 
-Monetization for product-led AI and SaaS apps. RevTurbine runs your plans, entitlements, trials, usage limits and in-app upgrade prompts from one Playbook, so you can change pricing and packaging without changing code.
+Monetization for product-led and agent-led growth. RevTurbine runs your plans, entitlements, trials, usage limits and in-app upgrade prompts from one Playbook, for human and agent users, so you can change pricing and packaging without changing code.
 
 ## Get started
 
 Scaffold RevTurbine into an app, with the agent skills installed for your coding agent:
 
 ```bash
-npm create revturbine@latest
+npx revturbine create
 ```
 
 Or use the pieces directly:
@@ -17,7 +17,7 @@ Or use the pieces directly:
 | [revturbine-sdk](https://github.com/revt-eng/revturbine-sdk) | The SDK (`@revturbine/sdk`): placement decisioning, entitlement checks and usage tracking |
 | [revturbine-cli](https://github.com/revt-eng/revturbine-cli) | The command-line tool (`@revturbine/cli`): validate a Playbook and take it live |
 | [revturbine-skills](https://github.com/revt-eng/revturbine-skills) | Agent skills that walk a coding agent through the integration: `npx skills add revt-eng/revturbine-skills` |
-| [create-revturbine](https://github.com/revt-eng/create-revturbine) | The `npm create revturbine` launcher |
+| [create-revturbine](https://github.com/revt-eng/create-revturbine) | The launchers behind `npx revturbine create` and `npm create revturbine` |
 
 Full guide: [revturbine.com/docs](https://revturbine.com/docs)
 
