@@ -23,6 +23,6 @@ Full guide: [revturbine.com/docs](https://revturbine.com/docs)
 
 ## Who we are
 
-Built by [Mark Miller](https://github.com/markmillernz) and [Kent Gillenwater](https://github.com/kentg-revturbine).
+Built in Seattle by [Mark Miller](https://github.com/markmillernz) and [Kent Gillenwater](https://github.com/kentg-revturbine).
 
 [Website](https://revturbine.com) · [Docs](https://revturbine.com/docs) · [Founders](https://revturbine.com/founders) · [X](https://x.com/RevTurbine) · [LinkedIn](https://www.linkedin.com/company/revturbine)
